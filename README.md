@@ -1,5 +1,5 @@
 <div align='center'>
-<img  src="https://github.com/namansharma18899/lets-type/blob/master/assets/logo.svg"  height=250px>
+<img  src="https://raw.githubusercontent.com/namansharma18899/lets-type/master/assets/logo.svg"  height=250px>
 <hr>
 
 ### **✨ Performant, reliable & classy Typing Speed app. ✨**
@@ -22,6 +22,9 @@
 
 ## 🌎 Overview
 Welcome to Let's Type, a sleek and efficient terminal-based typing speed calculator built with Python. Elevate your typing skills and track your progress with this interactive and user-friendly tool.
+
+
+> **📦 Install it now:** [`pip install -i https://test.pypi.org/simple/ lets-type`](https://test.pypi.org/project/lets-type/)
 
 <!-- 
 ## Table on Contents

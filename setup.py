@@ -2,7 +2,7 @@ from setuptools import setup, find_packages
 
 setup(
     name='lets_type',
-    version='1.0.19',
+    version='1.1.0', # major.minor.patch for TestPyPi
     author='Naman Sharma',
     author_email='namansharma18899@gmail.com',
     description='A small, cool & performant typing app.',
