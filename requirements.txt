@@ -1,2 +1,1 @@
-requests
-colorama
+urllib3>=1.26.0
